@@ -1,0 +1,24 @@
+* About
+
+This page is about my personal details. This page aims to present information that has relevance
+to my own competencies. You may be interested in these pages if you are searching to fill
+employment situations. -- Thank You for looking here.
+
+** Business Information Infrastructure
+
+- [x] Cloud, Virtual Infrastructure
+- [x] Network Infrastructure
+- [x] Server Technologies
+- [x] Cisco, and other network hardware
+
+** A List Network Resource Locators
+
+1. [[Permanent Uniform Resource Locator][http://purl.org/Gunter.Liszewski]]
+2. [[on Gitorious.org][http://gitorious.org/~gunterlis]]
+3. [[on GitHub.com][http://glisze.github.io]], [[http://rCooDr.github.io]], some current 
+   and public technology threads
+4. [[http://3.jax-ml-45.appspot.com/project.html]], another current technology path...
+
+* This is work in progress
+
+- [x] 2013-11-29 13:08
