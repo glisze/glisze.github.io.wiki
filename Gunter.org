@@ -1,5 +1,7 @@
 * About
 
+  (this page is out of date, see below)
+  
 This page is about my personal details. This page aims to present information that has relevance
 to my own competencies. You may be interested in these pages if you are searching to fill
 employment situations. -- Thank You for looking here.
@@ -19,6 +21,7 @@ employment situations. -- Thank You for looking here.
    and public technology threads
 4. [[http://3.jax-ml-45.appspot.com/project.html]], another current technology path...
 
-* This is work in progress
+** This is work in progress
 
 - [x] 2013-11-29 13:08
+- [ ] 2024-04-11 18:03
