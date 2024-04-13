@@ -13,15 +13,17 @@ employment situations. -- Thank You for looking here.
 - [x] Server Technologies
 - [x] Cisco, and other network hardware
 
-** A List Network Resource Locators
+** A List of Network Resource Locators
 
-1. [[Permanent Uniform Resource Locator][http://purl.org/Gunter.Liszewski]]
-2. [[on Gitorious.org][http://gitorious.org/~gunterlis]]
-3. [[on GitHub.com][http://glisze.github.io]], [[http://rCooDr.github.io]], some current 
+# 1. [[Permanent Uniform Resource Locator][https://purl.org/Gunter.Liszewski]]
+  1. [[https://gitlab.com/glisze]]
+# 2. [[on Gitorious.org][http://gitlab.org/glisze]]
+  3. [[https://github.com/glisze]]
+# 3. [[on GitHub.com][http://glisze.github.io]], [[http://rCooDr.github.io]], some current 
    and public technology threads
-4. [[http://3.jax-ml-45.appspot.com/project.html]], another current technology path...
+#  4. [[http://3.jax-ml-45.appspot.com/project.html]], another current technology path...
 
-** This is work in progress
+** This may  have been progress
 
 - [x] 2013-11-29 13:08
 - [ ] 2024-04-11 18:03
