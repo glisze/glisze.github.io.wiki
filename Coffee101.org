@@ -1,8 +1,13 @@
 ** Coffee 101 WatchKit App
 
-*** COMMENT a placeholder, this is the support page of an experimental WatchKit app
+  We experiment and we explore WatchKit complications.
 
+  The product is installed on our watch thanks to the 'Device Hub' facilities.
+
+  '78.3 MG' it shows.  We did record 3 medium size coffees yesterday.
+
+  
 #+BEGIN_QUOTE
-experimental support page
+experimental
 #+END_QUOTE
 
