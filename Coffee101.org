@@ -2,3 +2,7 @@
 
 *** COMMENT a placeholder, this is the support page of an experimental WatchKit app
 
+#+BEGIN_QUOTE
+experimental support page
+#+END_QUOTE
+
