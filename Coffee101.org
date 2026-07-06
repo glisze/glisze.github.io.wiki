@@ -11,3 +11,8 @@
 experimental
 #+END_QUOTE
 
+  On the face of it
+
+  [[./i/coffee101.png]]
+
+  
