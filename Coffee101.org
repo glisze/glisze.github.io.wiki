@@ -13,6 +13,6 @@ experimental
 
   On the face of it
 
-  [[./i/coffee101.png]]
+  [[https://github.com/glisze/glisze.github.io/wiki/Coffee101/i/coffee101.png]]
 
   
